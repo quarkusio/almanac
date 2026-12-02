@@ -1174,7 +1174,7 @@
 {"key":"quarkus.hibernate-orm.jdbc.statement-batch-size","h":[["0.11.0","fbb07a5215c45b8f"],["0.13.0",null],["1.6.0.CR1","ae4d047aec1151f2"],["1.8.0.CR1","16c6e929c0d2615d"],["3.9.0.CR1","fbd75120d10ca957"]]}
 {"key":"quarkus.hibernate-orm.jdbc.statement-fetch-size","h":[["0.11.0","134837a54e243b67"],["0.13.0",null],["1.6.0.CR1","b3b8c16826285f1f"],["1.8.0.CR1","0b98730a99fb4108"],["3.9.0.CR1","69437dc4f2e7f2f6"]]}
 {"key":"quarkus.hibernate-orm.jdbc.timezone","h":[["0.11.0","dcdadab69616ca08"],["0.13.0",null],["1.6.0.CR1","c5bb572b9b1910b6"],["1.8.0.CR1","1b1e9eb12e0d8d07"],["3.9.0.CR1","d1a8a6cd3434895a"]]}
-{"key":"quarkus.hibernate-orm.log-session-metrics","h":[["2.5.0.CR1","462994ceb4233c20"],["4.0.0.Beta2","b371d67916e6ee28"]]}
+{"key":"quarkus.hibernate-orm.log-session-metrics","h":[["2.5.0.CR1","462994ceb4233c20"],["3.40.2","87851c7b9ffbb67c"],["4.0.0.Beta1","462994ceb4233c20"],["4.0.0.Beta2","b371d67916e6ee28"]]}
 {"key":"quarkus.hibernate-orm.log.bind-param","h":[["1.6.0.CR1","0da0d56b82a6111f"],["1.10.0.CR1","6b0479b7695e515b"],["4.0.0.Beta1",null]]}
 {"key":"quarkus.hibernate-orm.log.bind-parameters","h":[["1.10.0.CR1","ce0372d305b76c2d"]]}
 {"key":"quarkus.hibernate-orm.log.format-sql","h":[["1.9.0.CR1","e4c54d583c4832d2"],["1.10.0.CR1","dfdeab679b8ba23f"],["3.9.0.CR1","fbeab032285383e6"]]}

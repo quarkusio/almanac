@@ -5344,7 +5344,7 @@
 {"id":"quarkus-bootstrap-maven-resolver io.quarkus.bootstrap.resolver.maven.workspace.LocalProject","h":[["3.0.0.Alpha1","+"]]}
 {"id":"quarkus-bootstrap-maven-resolver io.quarkus.bootstrap.resolver.maven.workspace.LocalProject POM_XML:Ljava/lang/String;","h":[["3.0.0.Alpha1","+sf"]]}
 {"id":"quarkus-bootstrap-maven-resolver io.quarkus.bootstrap.resolver.maven.workspace.LocalProject PROJECT_GROUPID:Ljava/lang/String;","h":[["3.0.0.Alpha1","+sf"]]}
-{"id":"quarkus-bootstrap-maven-resolver io.quarkus.bootstrap.resolver.maven.workspace.LocalProject createFromProvidedModules(Lio/quarkus/bootstrap/resolver/maven/BootstrapMavenContext;Ljava/nio/file/Path;Ljava/util/List;)Lio/quarkus/bootstrap/resolver/maven/workspace/LocalProject;","h":[["3.37.4","+s"],["3.38.0.CR1",null],["3.38.0","+s"]]}
+{"id":"quarkus-bootstrap-maven-resolver io.quarkus.bootstrap.resolver.maven.workspace.LocalProject createFromProvidedModules(Lio/quarkus/bootstrap/resolver/maven/BootstrapMavenContext;Ljava/nio/file/Path;Ljava/util/List;)Lio/quarkus/bootstrap/resolver/maven/workspace/LocalProject;","h":[["3.33.5","+s"],["3.34.0.CR1",null],["3.37.4","+s"],["3.38.0.CR1",null],["3.38.0","+s"]]}
 {"id":"quarkus-bootstrap-maven-resolver io.quarkus.bootstrap.resolver.maven.workspace.LocalProject getAppArtifact()Lio/quarkus/maven/dependency/ResolvedDependency;","h":[["3.0.0.Alpha1","+"]]}
 {"id":"quarkus-bootstrap-maven-resolver io.quarkus.bootstrap.resolver.maven.workspace.LocalProject getAppArtifact(Ljava/lang/String;)Lio/quarkus/maven/dependency/ResolvedDependency;","h":[["3.0.0.Alpha1","+"]]}
 {"id":"quarkus-bootstrap-maven-resolver io.quarkus.bootstrap.resolver.maven.workspace.LocalProject getArtifactId()Ljava/lang/String;","h":[["3.0.0.Alpha1","+"]]}
@@ -13994,6 +13994,8 @@
 {"id":"quarkus-core-deployment io.quarkus.deployment.steps.ThreadPoolSetup createExecutor(Lio/quarkus/runtime/ExecutorRecorder;Lio/quarkus/deployment/builditem/ShutdownContextBuildItem;Lio/quarkus/deployment/builditem/LaunchModeBuildItem;Ljava/util/Optional;Ljava/util/Optional;)Lio/quarkus/deployment/builditem/ExecutorBuildItem;","h":[["3.0.0.Alpha1","+"]]}
 {"id":"quarkus-core-deployment io.quarkus.deployment.steps.ValueRegistryProcessor$$accessor","h":[["3.31.0.CR1","+f"]]}
 {"id":"quarkus-core-deployment io.quarkus.deployment.steps.ValueRegistryProcessor$$accessor construct()Ljava/lang/Object;","h":[["3.31.0.CR1","+s"]]}
+{"id":"quarkus-core-deployment io.quarkus.deployment.steps.ZstdJniBuildStep","h":[["3.33.5","+"],["3.34.0.CR1",null],["3.40.2","+"]]}
+{"id":"quarkus-core-deployment io.quarkus.deployment.steps.ZstdJniBuildStep <init>()V","h":[["3.33.5","+"],["3.34.0.CR1",null],["3.40.2","+"]]}
 {"id":"quarkus-core-deployment io.quarkus.deployment.types.TypeParser","h":[["3.16.0.CR1","+"]]}
 {"id":"quarkus-core-deployment io.quarkus.deployment.types.TypeParser parse(Ljava/lang/String;)Ljava/lang/reflect/Type;","h":[["3.16.0.CR1","+s"]]}
 {"id":"quarkus-core-deployment io.quarkus.deployment.util.ArtifactInfoUtil","h":[["3.0.0.Alpha1","+f"]]}
@@ -28393,7 +28395,7 @@
 {"id":"quarkus-hibernate-orm-deployment io.quarkus.hibernate.orm.deployment.HibernateOrmConfig isAnyPropertySet()Z","h":[["3.0.0.Alpha1","+"],["3.0.0.Alpha3",null]]}
 {"id":"quarkus-hibernate-orm-deployment io.quarkus.hibernate.orm.deployment.HibernateOrmConfig log()Lio/quarkus/hibernate/orm/deployment/HibernateOrmConfig$HibernateOrmConfigLog;","h":[["3.9.0.CR1","+"]]}
 {"id":"quarkus-hibernate-orm-deployment io.quarkus.hibernate.orm.deployment.HibernateOrmConfig log:Lio/quarkus/hibernate/orm/deployment/HibernateOrmConfig$HibernateOrmConfigLog;","h":[["3.0.0.Alpha1","+"],["3.9.0.CR1",null]]}
-{"id":"quarkus-hibernate-orm-deployment io.quarkus.hibernate.orm.deployment.HibernateOrmConfig logSessionMetrics()Ljava/util/Optional;","h":[["3.9.0.CR1","+"]]}
+{"id":"quarkus-hibernate-orm-deployment io.quarkus.hibernate.orm.deployment.HibernateOrmConfig logSessionMetrics()Ljava/util/Optional;","h":[["3.9.0.CR1","+"],["3.40.2","+R since 3.40"]]}
 {"id":"quarkus-hibernate-orm-deployment io.quarkus.hibernate.orm.deployment.HibernateOrmConfig logSessionMetrics:Ljava/util/Optional;","h":[["3.0.0.Alpha1","+"],["3.9.0.CR1",null]]}
 {"id":"quarkus-hibernate-orm-deployment io.quarkus.hibernate.orm.deployment.HibernateOrmConfig mapping()Lio/quarkus/hibernate/orm/deployment/HibernateOrmConfig$HibernateOrmConfigMapping;","h":[["3.25.0.CR1","+"]]}
 {"id":"quarkus-hibernate-orm-deployment io.quarkus.hibernate.orm.deployment.HibernateOrmConfig metrics()Lio/quarkus/hibernate/orm/deployment/HibernateOrmConfig$HibernateOrmConfigMetric;","h":[["3.9.0.CR1","+"]]}
@@ -31285,6 +31287,7 @@
 {"id":"quarkus-hibernate-reactive io.quarkus.hibernate.reactive.runtime.HibernateReactiveRecorder OPENED_SESSIONS_STATE_STATELESS:Lio/quarkus/hibernate/reactive/runtime/OpenedSessionsState;","h":[["3.35.0.CR1","+sf"]]}
 {"id":"quarkus-hibernate-reactive io.quarkus.hibernate.reactive.runtime.HibernateReactiveRecorder callHibernateReactiveFeatureInit(Z)V","h":[["3.0.0.Alpha1","+"],["3.0.0.Alpha5",null],["3.0.0.Beta1","+"]]}
 {"id":"quarkus-hibernate-reactive io.quarkus.hibernate.reactive.runtime.HibernateReactiveRecorder checkActiveSupplier(Ljava/lang/String;Ljava/util/Optional;Ljava/util/Set;)Ljava/util/function/Supplier;","h":[["3.29.0.CR1","+"]]}
+{"id":"quarkus-hibernate-reactive io.quarkus.hibernate.reactive.runtime.HibernateReactiveRecorder clearOpenedSessionsStateOnShutdown(Lio/quarkus/runtime/ShutdownContext;)V","h":[["3.40.2","+"]]}
 {"id":"quarkus-hibernate-reactive io.quarkus.hibernate.reactive.runtime.HibernateReactiveRecorder getSession(Ljava/lang/String;)Lorg/hibernate/reactive/mutiny/Mutiny$Session;","h":[["3.35.0.CR1","+s"]]}
 {"id":"quarkus-hibernate-reactive io.quarkus.hibernate.reactive.runtime.HibernateReactiveRecorder getSession(Ljava/lang/String;Ljava/lang/String;)Lorg/hibernate/reactive/mutiny/Mutiny$Session;","h":[["3.38.0.CR1","+s"]]}
 {"id":"quarkus-hibernate-reactive io.quarkus.hibernate.reactive.runtime.HibernateReactiveRecorder getStatelessSession(Ljava/lang/String;)Lorg/hibernate/reactive/mutiny/Mutiny$StatelessSession;","h":[["3.35.0.CR1","+s"]]}
@@ -35758,6 +35761,7 @@
 {"id":"quarkus-junit-internal io.quarkus.test.QuarkusDevModeTest setBuildSystemProperty(Ljava/lang/String;Ljava/lang/String;)Lio/quarkus/test/QuarkusDevModeTest;","h":[["3.31.0.CR1","+"]]}
 {"id":"quarkus-junit-internal io.quarkus.test.QuarkusDevModeTest setCodeGenSources([Ljava/lang/String;)Lio/quarkus/test/QuarkusDevModeTest;","h":[["3.31.0.CR1","+v"]]}
 {"id":"quarkus-junit-internal io.quarkus.test.QuarkusDevModeTest setCommandLineArgs([Ljava/lang/String;)Lio/quarkus/test/QuarkusDevModeTest;","h":[["3.31.0.CR1","+"]]}
+{"id":"quarkus-junit-internal io.quarkus.test.QuarkusDevModeTest setForcedDependencies(Ljava/util/List;)Lio/quarkus/test/QuarkusDevModeTest;","h":[["3.33.5","+"],["3.34.0.CR1",null],["3.40.2","+"]]}
 {"id":"quarkus-junit-internal io.quarkus.test.QuarkusDevModeTest setLogFileName(Ljava/lang/String;)Lio/quarkus/test/QuarkusDevModeTest;","h":[["3.31.0.CR1","+R"]]}
 {"id":"quarkus-junit-internal io.quarkus.test.QuarkusDevModeTest setLogRecordPredicate(Ljava/util/function/Predicate;)Lio/quarkus/test/QuarkusDevModeTest;","h":[["3.31.0.CR1","+"]]}
 {"id":"quarkus-junit-internal io.quarkus.test.QuarkusDevModeTest setTestArchiveProducer(Ljava/util/function/Supplier;)Lio/quarkus/test/QuarkusDevModeTest;","h":[["3.31.0.CR1","+"]]}
@@ -45315,6 +45319,8 @@
 {"id":"quarkus-mongodb-panache-common io.quarkus.mongodb.panache.common.binder.PanacheQlQueryBinder bindQuery(Ljava/lang/Class;Ljava/lang/String;Ljava/util/Map;)Lorg/bson/conversions/Bson;","h":[["3.37.0.CR1","+s"]]}
 {"id":"quarkus-mongodb-panache-common io.quarkus.mongodb.panache.common.binder.PanacheQlQueryBinder bindQuery(Ljava/lang/Class;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;","h":[["3.0.0.Alpha1","+s"],["3.37.0.CR1",null]]}
 {"id":"quarkus-mongodb-panache-common io.quarkus.mongodb.panache.common.binder.PanacheQlQueryBinder bindQuery(Ljava/lang/Class;Ljava/lang/String;[Ljava/lang/Object;)Lorg/bson/conversions/Bson;","h":[["3.37.0.CR1","+s"]]}
+{"id":"quarkus-mongodb-panache-common io.quarkus.mongodb.panache.common.binder.PanacheQlQueryBinder bindUpdate(Ljava/lang/Class;Ljava/lang/String;Ljava/util/Map;)Lorg/bson/conversions/Bson;","h":[["3.40.2","+s"]]}
+{"id":"quarkus-mongodb-panache-common io.quarkus.mongodb.panache.common.binder.PanacheQlQueryBinder bindUpdate(Ljava/lang/Class;Ljava/lang/String;[Ljava/lang/Object;)Lorg/bson/conversions/Bson;","h":[["3.40.2","+s"]]}
 {"id":"quarkus-mongodb-panache-common io.quarkus.mongodb.panache.common.jackson.ObjectIdDeserializer","h":[["3.0.0.Alpha1","+ extends com.fasterxml.jackson.databind.deser.std.StdDeserializer"]]}
 {"id":"quarkus-mongodb-panache-common io.quarkus.mongodb.panache.common.jackson.ObjectIdDeserializer <init>()V","h":[["3.0.0.Alpha1","+"]]}
 {"id":"quarkus-mongodb-panache-common io.quarkus.mongodb.panache.common.jackson.ObjectIdDeserializer deserialize(Lcom/fasterxml/jackson/core/JsonParser;Lcom/fasterxml/jackson/databind/DeserializationContext;)Lorg/bson/types/ObjectId;","h":[["3.0.0.Alpha1","+"]]}
@@ -52012,9 +52018,11 @@
 {"id":"quarkus-opentelemetry io.quarkus.opentelemetry.runtime.tracing.instrumentation.reactivemessaging.ReactiveMessagingTracingIncomingDecorator","h":[["3.31.0.CR1","+ implements io.smallrye.reactive.messaging.PublisherDecorator"]]}
 {"id":"quarkus-opentelemetry io.quarkus.opentelemetry.runtime.tracing.instrumentation.reactivemessaging.ReactiveMessagingTracingIncomingDecorator <init>()V","h":[["3.31.0.CR1","+"]]}
 {"id":"quarkus-opentelemetry io.quarkus.opentelemetry.runtime.tracing.instrumentation.reactivemessaging.ReactiveMessagingTracingIncomingDecorator decorate(Lio/smallrye/mutiny/Multi;Ljava/lang/String;Z)Lio/smallrye/mutiny/Multi;","h":[["3.31.0.CR1","+"]]}
+{"id":"quarkus-opentelemetry io.quarkus.opentelemetry.runtime.tracing.instrumentation.reactivemessaging.ReactiveMessagingTracingIncomingDecorator getPriority()I","h":[["3.40.2","+"]]}
 {"id":"quarkus-opentelemetry io.quarkus.opentelemetry.runtime.tracing.instrumentation.reactivemessaging.ReactiveMessagingTracingOutgoingDecorator","h":[["3.31.0.CR1","+ implements io.smallrye.reactive.messaging.SubscriberDecorator"]]}
 {"id":"quarkus-opentelemetry io.quarkus.opentelemetry.runtime.tracing.instrumentation.reactivemessaging.ReactiveMessagingTracingOutgoingDecorator <init>()V","h":[["3.31.0.CR1","+"]]}
 {"id":"quarkus-opentelemetry io.quarkus.opentelemetry.runtime.tracing.instrumentation.reactivemessaging.ReactiveMessagingTracingOutgoingDecorator decorate(Lio/smallrye/mutiny/Multi;Ljava/util/List;Z)Lio/smallrye/mutiny/Multi;","h":[["3.31.0.CR1","+"]]}
+{"id":"quarkus-opentelemetry io.quarkus.opentelemetry.runtime.tracing.instrumentation.reactivemessaging.ReactiveMessagingTracingOutgoingDecorator getPriority()I","h":[["3.40.2","+"]]}
 {"id":"quarkus-opentelemetry io.quarkus.opentelemetry.runtime.tracing.instrumentation.restclient.OpenTelemetryClientFilter","h":[["3.31.0.CR1","+ implements jakarta.ws.rs.client.ClientRequestFilter,jakarta.ws.rs.client.ClientResponseFilter"]]}
 {"id":"quarkus-opentelemetry io.quarkus.opentelemetry.runtime.tracing.instrumentation.restclient.OpenTelemetryClientFilter <init>()V","h":[["3.31.0.CR1","+"]]}
 {"id":"quarkus-opentelemetry io.quarkus.opentelemetry.runtime.tracing.instrumentation.restclient.OpenTelemetryClientFilter <init>(Lio/opentelemetry/api/OpenTelemetry;Lio/quarkus/opentelemetry/runtime/config/runtime/OTelRuntimeConfig;)V","h":[["3.31.0.CR1","+"]]}
@@ -60837,6 +60845,8 @@
 {"id":"quarkus-reactive-routes io.quarkus.vertx.web.runtime.RouteHandler handle(Lio/vertx/ext/web/RoutingContext;)V","h":[["3.0.0.Alpha1","+"]]}
 {"id":"quarkus-reactive-routes io.quarkus.vertx.web.runtime.RouteHandler invoke(Lio/vertx/ext/web/RoutingContext;)V","h":[["3.0.0.Alpha1","+a"]]}
 {"id":"quarkus-reactive-routes io.quarkus.vertx.web.runtime.RouteHandlers","h":[["3.0.0.Alpha1","+f"]]}
+{"id":"quarkus-reactive-routes io.quarkus.vertx.web.runtime.RouteHandlers bodyAsJsonArray(Lio/vertx/ext/web/RequestBody;)Lio/vertx/core/json/JsonArray;","h":[["3.40.2","+s"]]}
+{"id":"quarkus-reactive-routes io.quarkus.vertx.web.runtime.RouteHandlers bodyAsJsonObject(Lio/vertx/ext/web/RequestBody;)Lio/vertx/core/json/JsonObject;","h":[["3.40.2","+s"]]}
 {"id":"quarkus-reactive-routes io.quarkus.vertx.web.runtime.RouteHandlers setContentType(Lio/vertx/ext/web/RoutingContext;Ljava/lang/String;)V","h":[["3.0.0.Alpha1","+s"]]}
 {"id":"quarkus-reactive-routes io.quarkus.vertx.web.runtime.RouteMatcher","h":[["3.0.0.Alpha1","+"]]}
 {"id":"quarkus-reactive-routes io.quarkus.vertx.web.runtime.RouteMatcher <init>(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;I)V","h":[["3.0.0.Alpha1","+"]]}
@@ -67423,6 +67433,7 @@
 {"id":"quarkus-rest io.quarkus.resteasy.reactive.server.runtime.ResteasyReactiveRuntimeRecorder <init>(Lio/quarkus/runtime/RuntimeValue;Lio/quarkus/runtime/RuntimeValue;)V","h":[["3.25.0.CR1","+"]]}
 {"id":"quarkus-rest io.quarkus.resteasy.reactive.server.runtime.ResteasyReactiveRuntimeRecorder <init>(Lio/quarkus/vertx/http/runtime/HttpConfiguration;)V","h":[["3.9.0.CR1","+"],["3.19.0.CR1",null]]}
 {"id":"quarkus-rest io.quarkus.resteasy.reactive.server.runtime.ResteasyReactiveRuntimeRecorder <init>(Lio/quarkus/vertx/http/runtime/VertxHttpConfig;)V","h":[["3.19.0.CR1","+"],["3.25.0.CR1",null]]}
+{"id":"quarkus-rest io.quarkus.resteasy.reactive.server.runtime.ResteasyReactiveRuntimeRecorder checkStaticResourceShadowing(Lio/quarkus/runtime/RuntimeValue;Ljava/lang/String;Ljava/util/Set;)V","h":[["3.40.2","+"]]}
 {"id":"quarkus-rest io.quarkus.resteasy.reactive.server.runtime.ResteasyReactiveRuntimeRecorder configureHandlers(Lio/quarkus/runtime/RuntimeValue;Ljava/util/Map;)V","h":[["3.9.0.CR1","+"]]}
 {"id":"quarkus-rest io.quarkus.resteasy.reactive.server.runtime.ResteasyReactiveRuntimeRecorder runtimeConfiguration(Lio/quarkus/runtime/RuntimeValue;)Ljava/util/function/Supplier;","h":[["3.25.0.CR1","+"]]}
 {"id":"quarkus-rest io.quarkus.resteasy.reactive.server.runtime.ResteasyReactiveRuntimeRecorder runtimeConfiguration(Lio/quarkus/runtime/RuntimeValue;Lio/quarkus/resteasy/reactive/server/runtime/ResteasyReactiveServerRuntimeConfig;)Ljava/util/function/Supplier;","h":[["3.9.0.CR1","+"],["3.25.0.CR1",null]]}
@@ -67441,6 +67452,18 @@
 {"id":"quarkus-rest io.quarkus.resteasy.reactive.server.runtime.ResteasyReactiveTestHttpProvider","h":[["3.9.0.CR1","+ implements io.quarkus.runtime.test.TestHttpEndpointProvider"]]}
 {"id":"quarkus-rest io.quarkus.resteasy.reactive.server.runtime.ResteasyReactiveTestHttpProvider <init>()V","h":[["3.9.0.CR1","+"]]}
 {"id":"quarkus-rest io.quarkus.resteasy.reactive.server.runtime.ResteasyReactiveTestHttpProvider endpointProvider()Ljava/util/function/Function;","h":[["3.9.0.CR1","+"]]}
+{"id":"quarkus-rest io.quarkus.resteasy.reactive.server.runtime.RuntimeResourceMatcher","h":[["3.40.2","+f"]]}
+{"id":"quarkus-rest io.quarkus.resteasy.reactive.server.runtime.RuntimeResourceMatcher <init>(Lorg/jboss/resteasy/reactive/server/core/Deployment;)V","h":[["3.40.2","+"]]}
+{"id":"quarkus-rest io.quarkus.resteasy.reactive.server.runtime.RuntimeResourceMatcher match(Ljava/lang/String;Ljava/lang/String;)Lio/quarkus/resteasy/reactive/server/runtime/RuntimeResourceMatcher$Match;","h":[["3.40.2","+"]]}
+{"id":"quarkus-rest io.quarkus.resteasy.reactive.server.runtime.RuntimeResourceMatcher$Match","h":[["3.40.2","+r"]]}
+{"id":"quarkus-rest io.quarkus.resteasy.reactive.server.runtime.RuntimeResourceMatcher$Match <init>(Lorg/jboss/resteasy/reactive/server/mapping/RequestMapper$RequestMatch;Lorg/jboss/resteasy/reactive/server/mapping/RequestMapper$RequestMatch;)V","h":[["3.40.2","+"]]}
+{"id":"quarkus-rest io.quarkus.resteasy.reactive.server.runtime.RuntimeResourceMatcher$Match classMatch()Lorg/jboss/resteasy/reactive/server/mapping/RequestMapper$RequestMatch;","h":[["3.40.2","+"]]}
+{"id":"quarkus-rest io.quarkus.resteasy.reactive.server.runtime.RuntimeResourceMatcher$Match equals(Ljava/lang/Object;)Z","h":[["3.40.2","+f"]]}
+{"id":"quarkus-rest io.quarkus.resteasy.reactive.server.runtime.RuntimeResourceMatcher$Match hashCode()I","h":[["3.40.2","+f"]]}
+{"id":"quarkus-rest io.quarkus.resteasy.reactive.server.runtime.RuntimeResourceMatcher$Match methodMatch()Lorg/jboss/resteasy/reactive/server/mapping/RequestMapper$RequestMatch;","h":[["3.40.2","+"]]}
+{"id":"quarkus-rest io.quarkus.resteasy.reactive.server.runtime.RuntimeResourceMatcher$Match resource()Lorg/jboss/resteasy/reactive/server/mapping/RuntimeResource;","h":[["3.40.2","+"]]}
+{"id":"quarkus-rest io.quarkus.resteasy.reactive.server.runtime.RuntimeResourceMatcher$Match template()Ljava/lang/String;","h":[["3.40.2","+"]]}
+{"id":"quarkus-rest io.quarkus.resteasy.reactive.server.runtime.RuntimeResourceMatcher$Match toString()Ljava/lang/String;","h":[["3.40.2","+f"]]}
 {"id":"quarkus-rest io.quarkus.resteasy.reactive.server.runtime.StandardSecurityCheckInterceptor","h":[["3.9.0.CR1","+a"]]}
 {"id":"quarkus-rest io.quarkus.resteasy.reactive.server.runtime.StandardSecurityCheckInterceptor <init>()V","h":[["3.9.0.CR1","+"]]}
 {"id":"quarkus-rest io.quarkus.resteasy.reactive.server.runtime.StandardSecurityCheckInterceptor STANDARD_SECURITY_CHECK_INTERCEPTOR:Ljava/lang/String;","h":[["3.9.0.CR1","+sf"]]}
@@ -69188,6 +69211,7 @@
 {"id":"quarkus-rest-data-panache-deployment io.quarkus.rest.data.panache.deployment.ResourceMetadata <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;)V","h":[["3.0.0.Alpha3","+"],["3.2.3.Final",null]]}
 {"id":"quarkus-rest-data-panache-deployment io.quarkus.rest.data.panache.deployment.ResourceMetadata <init>(Ljava/lang/String;Ljava/lang/String;Lorg/jboss/jandex/ClassInfo;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;)V","h":[["3.2.3.Final","+"]]}
 {"id":"quarkus-rest-data-panache-deployment io.quarkus.rest.data.panache.deployment.ResourceMetadata <init>(Ljava/lang/String;Ljava/lang/String;Lorg/jboss/jandex/ClassInfo;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;)V","h":[["3.27.6.1","+"],["3.28.0.CR1",null],["3.33.4.1","+"],["3.34.0.CR1",null],["3.40.1.1","+"]]}
+{"id":"quarkus-rest-data-panache-deployment io.quarkus.rest.data.panache.deployment.ResourceMetadata <init>(Ljava/lang/String;Ljava/lang/String;Lorg/jboss/jandex/ClassInfo;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Ljava/util/Set;)V","h":[["3.33.5","+"],["3.34.0.CR1",null],["3.40.2","+"]]}
 {"id":"quarkus-rest-data-panache-deployment io.quarkus.rest.data.panache.deployment.ResourceMetadata <init>(Ljava/lang/String;Lorg/jboss/jandex/ClassInfo;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;)V","h":[["3.2.3.Final","+"]]}
 {"id":"quarkus-rest-data-panache-deployment io.quarkus.rest.data.panache.deployment.ResourceMetadata <init>(Ljava/lang/String;Lorg/jboss/jandex/ClassInfo;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;)V","h":[["3.27.6.1","+"],["3.28.0.CR1",null],["3.33.4.1","+"],["3.34.0.CR1",null],["3.40.1.1","+"]]}
 {"id":"quarkus-rest-data-panache-deployment io.quarkus.rest.data.panache.deployment.ResourceMetadata getEntityType()Ljava/lang/String;","h":[["3.0.0.Alpha1","+"]]}
@@ -69198,6 +69222,7 @@
 {"id":"quarkus-rest-data-panache-deployment io.quarkus.rest.data.panache.deployment.ResourceMetadata getResourceInterface()Lorg/jboss/jandex/ClassInfo;","h":[["3.2.3.Final","+"]]}
 {"id":"quarkus-rest-data-panache-deployment io.quarkus.rest.data.panache.deployment.ResourceMetadata getResourceName()Ljava/lang/String;","h":[["3.0.0.Alpha3","+"]]}
 {"id":"quarkus-rest-data-panache-deployment io.quarkus.rest.data.panache.deployment.ResourceMetadata getSecureFields()Ljava/util/Map;","h":[["3.27.6.1","+"],["3.28.0.CR1",null],["3.33.4.1","+"],["3.34.0.CR1",null],["3.40.1.1","+"]]}
+{"id":"quarkus-rest-data-panache-deployment io.quarkus.rest.data.panache.deployment.ResourceMetadata getSortableFields()Ljava/util/Set;","h":[["3.33.5","+"],["3.34.0.CR1",null],["3.40.2","+"]]}
 {"id":"quarkus-rest-data-panache-deployment io.quarkus.rest.data.panache.deployment.ResourceMethodListenerBuildItem","h":[["3.0.0.Alpha3","+f extends io.quarkus.builder.item.MultiBuildItem"]]}
 {"id":"quarkus-rest-data-panache-deployment io.quarkus.rest.data.panache.deployment.ResourceMethodListenerBuildItem <init>(Lorg/jboss/jandex/ClassInfo;Lorg/jboss/jandex/Type;)V","h":[["3.0.0.Alpha3","+"]]}
 {"id":"quarkus-rest-data-panache-deployment io.quarkus.rest.data.panache.deployment.ResourceMethodListenerBuildItem getClassInfo()Lorg/jboss/jandex/ClassInfo;","h":[["3.0.0.Alpha3","+"]]}
@@ -69580,6 +69605,8 @@
 {"id":"quarkus-rest-deployment io.quarkus.resteasy.reactive.server.deployment.SetupEndpointsResultBuildItem getAdditionalWriters()Lorg/jboss/resteasy/reactive/common/processor/AdditionalWriters;","h":[["3.9.0.CR1","+"]]}
 {"id":"quarkus-rest-deployment io.quarkus.resteasy.reactive.server.deployment.SetupEndpointsResultBuildItem getResourceClasses()Ljava/util/List;","h":[["3.9.0.CR1","+"]]}
 {"id":"quarkus-rest-deployment io.quarkus.resteasy.reactive.server.deployment.SetupEndpointsResultBuildItem getSubResourceClasses()Ljava/util/List;","h":[["3.9.0.CR1","+"]]}
+{"id":"quarkus-rest-deployment io.quarkus.resteasy.reactive.server.deployment.StaticResourceShadowingProcessor$$accessor","h":[["3.40.2","+f"]]}
+{"id":"quarkus-rest-deployment io.quarkus.resteasy.reactive.server.deployment.StaticResourceShadowingProcessor$$accessor construct()Ljava/lang/Object;","h":[["3.40.2","+s"]]}
 {"id":"quarkus-rest-deployment io.quarkus.resteasy.reactive.server.deployment.devui.ResteasyReactiveDevUIProcessor","h":[["3.9.0.CR1","+"]]}
 {"id":"quarkus-rest-deployment io.quarkus.resteasy.reactive.server.deployment.devui.ResteasyReactiveDevUIProcessor <init>()V","h":[["3.9.0.CR1","+"]]}
 {"id":"quarkus-rest-deployment io.quarkus.resteasy.reactive.server.deployment.devui.ResteasyReactiveDevUIProcessor createJsonRPCService(Lio/quarkus/deployment/annotations/BuildProducer;)V","h":[["3.9.0.CR1","+"]]}
@@ -70539,9 +70566,13 @@
 {"id":"quarkus-resteasy io.quarkus.resteasy.runtime.ResteasyFilter","h":[["3.0.0.Alpha1","+ extends org.jboss.resteasy.plugins.server.servlet.Filter30Dispatcher"]]}
 {"id":"quarkus-resteasy io.quarkus.resteasy.runtime.ResteasyFilter <init>()V","h":[["3.0.0.Alpha1","+"]]}
 {"id":"quarkus-resteasy io.quarkus.resteasy.runtime.ResteasyFilter doFilter(Ljakarta/servlet/ServletRequest;Ljakarta/servlet/ServletResponse;Ljakarta/servlet/FilterChain;)V","h":[["3.0.0.Alpha1","+"]]}
+{"id":"quarkus-resteasy io.quarkus.resteasy.runtime.ResteasyFilter init(Ljakarta/servlet/FilterConfig;)V","h":[["3.40.2","+"]]}
 {"id":"quarkus-resteasy io.quarkus.resteasy.runtime.ResteasyServlet","h":[["3.0.0.Alpha1","+ extends org.jboss.resteasy.plugins.server.servlet.HttpServlet30Dispatcher"]]}
 {"id":"quarkus-resteasy io.quarkus.resteasy.runtime.ResteasyServlet <init>()V","h":[["3.0.0.Alpha1","+"]]}
 {"id":"quarkus-resteasy io.quarkus.resteasy.runtime.ResteasyServlet service(Ljava/lang/String;Ljakarta/servlet/http/HttpServletRequest;Ljakarta/servlet/http/HttpServletResponse;)V","h":[["3.0.0.Alpha1","+"]]}
+{"id":"quarkus-resteasy io.quarkus.resteasy.runtime.ResteasyServletRecorder","h":[["3.40.2","+"]]}
+{"id":"quarkus-resteasy io.quarkus.resteasy.runtime.ResteasyServletRecorder <init>()V","h":[["3.40.2","+"]]}
+{"id":"quarkus-resteasy io.quarkus.resteasy.runtime.ResteasyServletRecorder setStaticResources(Ljava/util/Set;Ljava/util/List;)V","h":[["3.40.2","+"]]}
 {"id":"quarkus-resteasy io.quarkus.resteasy.runtime.ResteasyVertxConfig","h":[["3.0.0.Alpha1","+"],["3.19.0.CR1","+i"]]}
 {"id":"quarkus-resteasy io.quarkus.resteasy.runtime.ResteasyVertxConfig <init>()V","h":[["3.0.0.Alpha1","+"],["3.19.0.CR1",null]]}
 {"id":"quarkus-resteasy io.quarkus.resteasy.runtime.ResteasyVertxConfig responseBufferSize()I","h":[["3.19.0.CR1","+"]]}
@@ -70549,6 +70580,8 @@
 {"id":"quarkus-resteasy io.quarkus.resteasy.runtime.SecurityContextFilter","h":[["3.0.0.Alpha1","+ implements jakarta.ws.rs.container.ContainerRequestFilter"]]}
 {"id":"quarkus-resteasy io.quarkus.resteasy.runtime.SecurityContextFilter <init>()V","h":[["3.0.0.Alpha1","+"]]}
 {"id":"quarkus-resteasy io.quarkus.resteasy.runtime.SecurityContextFilter filter(Ljakarta/ws/rs/container/ContainerRequestContext;)V","h":[["3.0.0.Alpha1","+"]]}
+{"id":"quarkus-resteasy io.quarkus.resteasy.runtime.ServletStaticResourceShadowingCheck","h":[["3.40.2","+"]]}
+{"id":"quarkus-resteasy io.quarkus.resteasy.runtime.ServletStaticResourceShadowingCheck <init>()V","h":[["3.40.2","+"]]}
 {"id":"quarkus-resteasy io.quarkus.resteasy.runtime.StandardSecurityCheckInterceptor","h":[["3.6.8","+a"],["3.7.0.CR1",null],["3.7.1","+a"]]}
 {"id":"quarkus-resteasy io.quarkus.resteasy.runtime.StandardSecurityCheckInterceptor <init>()V","h":[["3.6.8","+"],["3.7.0.CR1",null],["3.7.1","+"]]}
 {"id":"quarkus-resteasy io.quarkus.resteasy.runtime.StandardSecurityCheckInterceptor intercept(Ljakarta/interceptor/InvocationContext;)Ljava/lang/Object;","h":[["3.6.8","+"],["3.7.0.CR1",null],["3.7.1","+"]]}
@@ -70560,6 +70593,9 @@
 {"id":"quarkus-resteasy io.quarkus.resteasy.runtime.StandardSecurityCheckInterceptor$PermitAllInterceptor <init>()V","h":[["3.6.8","+"],["3.7.0.CR1",null],["3.7.1","+"]]}
 {"id":"quarkus-resteasy io.quarkus.resteasy.runtime.StandardSecurityCheckInterceptor$RolesAllowedInterceptor","h":[["3.6.8","+fs extends io.quarkus.resteasy.runtime.StandardSecurityCheckInterceptor"],["3.7.0.CR1",null],["3.7.1","+fs extends io.quarkus.resteasy.runtime.StandardSecurityCheckInterceptor"]]}
 {"id":"quarkus-resteasy io.quarkus.resteasy.runtime.StandardSecurityCheckInterceptor$RolesAllowedInterceptor <init>()V","h":[["3.6.8","+"],["3.7.0.CR1",null],["3.7.1","+"]]}
+{"id":"quarkus-resteasy io.quarkus.resteasy.runtime.StaticResourceShadowingCheck","h":[["3.40.2","+f"]]}
+{"id":"quarkus-resteasy io.quarkus.resteasy.runtime.StaticResourceShadowingCheck <init>(Lorg/jboss/resteasy/spi/Registry;Ljava/lang/String;)V","h":[["3.40.2","+"]]}
+{"id":"quarkus-resteasy io.quarkus.resteasy.runtime.StaticResourceShadowingCheck check(Ljava/lang/String;Ljava/util/Collection;Ljava/util/Collection;)V","h":[["3.40.2","+"]]}
 {"id":"quarkus-resteasy io.quarkus.resteasy.runtime.UnauthorizedExceptionMapper","h":[["3.0.0.Alpha1","+ implements jakarta.ws.rs.ext.ExceptionMapper"]]}
 {"id":"quarkus-resteasy io.quarkus.resteasy.runtime.UnauthorizedExceptionMapper <init>()V","h":[["3.0.0.Alpha1","+"]]}
 {"id":"quarkus-resteasy io.quarkus.resteasy.runtime.UnauthorizedExceptionMapper toResponse(Lio/quarkus/security/UnauthorizedException;)Ljakarta/ws/rs/core/Response;","h":[["3.0.0.Alpha1","+"]]}
@@ -70596,6 +70632,7 @@
 {"id":"quarkus-resteasy io.quarkus.resteasy.runtime.standalone.ResteasyStandaloneRecorder <init>(Lio/quarkus/resteasy/runtime/ResteasyVertxConfig;Lio/quarkus/vertx/http/runtime/VertxHttpBuildTimeConfig;Lio/quarkus/runtime/RuntimeValue;)V","h":[["3.25.0.CR1","+"]]}
 {"id":"quarkus-resteasy io.quarkus.resteasy.runtime.standalone.ResteasyStandaloneRecorder <init>(Lio/quarkus/runtime/RuntimeValue;)V","h":[["3.0.0.Alpha1","+"],["3.25.0.CR1",null]]}
 {"id":"quarkus-resteasy io.quarkus.resteasy.runtime.standalone.ResteasyStandaloneRecorder META_INF_RESOURCES:Ljava/lang/String;","h":[["3.0.0.Alpha1","+sf"],["3.0.0.Alpha2",null]]}
+{"id":"quarkus-resteasy io.quarkus.resteasy.runtime.standalone.ResteasyStandaloneRecorder checkStaticResourceShadowing(Ljava/lang/String;Ljava/util/Set;)V","h":[["3.40.2","+"]]}
 {"id":"quarkus-resteasy io.quarkus.resteasy.runtime.standalone.ResteasyStandaloneRecorder defaultAuthFailureHandler()Lio/vertx/core/Handler;","h":[["3.0.0.Alpha2","+"]]}
 {"id":"quarkus-resteasy io.quarkus.resteasy.runtime.standalone.ResteasyStandaloneRecorder start(Lio/quarkus/runtime/ShutdownContext;Z)V","h":[["3.0.0.Alpha1","+"]]}
 {"id":"quarkus-resteasy io.quarkus.resteasy.runtime.standalone.ResteasyStandaloneRecorder staticInit(Lorg/jboss/resteasy/spi/ResteasyDeployment;Ljava/lang/String;)V","h":[["3.0.0.Alpha1","+"]]}
@@ -80500,6 +80537,7 @@
 {"id":"quarkus-test-common io.quarkus.test.common.ListeningAddress HTTP_PORT:Lio/quarkus/value/registry/ValueRegistry$RuntimeKey;","h":[["3.32.0.CR1","+sf"]]}
 {"id":"quarkus-test-common io.quarkus.test.common.ListeningAddress HTTP_TEST_PORT:Lio/quarkus/registry/ValueRegistry$RuntimeKey;","h":[["3.31.0.CR1","+sf"],["3.32.0.CR1",null]]}
 {"id":"quarkus-test-common io.quarkus.test.common.ListeningAddress HTTP_TEST_PORT:Lio/quarkus/value/registry/ValueRegistry$RuntimeKey;","h":[["3.32.0.CR1","+sf"]]}
+{"id":"quarkus-test-common io.quarkus.test.common.ListeningAddress LAMBDA_BASE_URI:Lio/quarkus/value/registry/ValueRegistry$RuntimeKey;","h":[["3.40.2","+sf"]]}
 {"id":"quarkus-test-common io.quarkus.test.common.ListeningAddress LISTENING_ADDRESS:Lio/quarkus/value/registry/ValueRegistry$RuntimeKey;","h":[["3.35.0.CR1","+sf"]]}
 {"id":"quarkus-test-common io.quarkus.test.common.ListeningAddress LOCAL_BASE_URI:Lio/quarkus/registry/ValueRegistry$RuntimeKey;","h":[["3.31.0","+sf"],["3.32.0.CR1",null]]}
 {"id":"quarkus-test-common io.quarkus.test.common.ListeningAddress LOCAL_BASE_URI:Lio/quarkus/value/registry/ValueRegistry$RuntimeKey;","h":[["3.32.0.CR1","+sf"]]}
@@ -80594,6 +80632,9 @@
 {"id":"quarkus-test-common io.quarkus.test.common.ResourceArg value()Ljava/lang/String;","h":[["3.0.0.Alpha1","+"]]}
 {"id":"quarkus-test-common io.quarkus.test.common.RestAssuredStateManager","h":[["3.30.3","+"]]}
 {"id":"quarkus-test-common io.quarkus.test.common.RestAssuredStateManager clearState()V","h":[["3.30.3","+s"]]}
+{"id":"quarkus-test-common io.quarkus.test.common.RestAssuredStateManager clearState(Lio/quarkus/value/registry/ValueRegistry;)V","h":[["3.40.2","+s"]]}
+{"id":"quarkus-test-common io.quarkus.test.common.RestAssuredStateManager setTestUri(Lio/quarkus/value/registry/ValueRegistry;)V","h":[["3.40.2","+s"]]}
+{"id":"quarkus-test-common io.quarkus.test.common.RestAssuredStateManager setTestUri(Lio/quarkus/value/registry/ValueRegistry;Ljava/lang/String;)V","h":[["3.40.2","+s"]]}
 {"id":"quarkus-test-common io.quarkus.test.common.RestAssuredStateManager setTestUri(Ljava/net/URI;)V","h":[["3.38.0.CR1","+s"]]}
 {"id":"quarkus-test-common io.quarkus.test.common.RestAssuredStateManager setTestUri(Ljava/net/URI;Ljava/lang/String;)V","h":[["3.38.0.CR1","+s"]]}
 {"id":"quarkus-test-common io.quarkus.test.common.RestAssuredStateManager setURL(Z)V","h":[["3.30.3","+s"],["3.38.0.CR1","+sR since 3.36"]]}
