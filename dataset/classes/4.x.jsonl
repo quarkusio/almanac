@@ -2,6 +2,7 @@
 {"id":"quarkus-aesh io.quarkus.aesh.runtime.AeshCommandMetadata","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-aesh io.quarkus.aesh.runtime.AeshContext","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-aesh io.quarkus.aesh.runtime.AeshContext$1","h":[["4.0.0.Beta2","+"]]}
+{"id":"quarkus-aesh io.quarkus.aesh.runtime.AeshMetadataSupport","h":[["4.0.2","+"]]}
 {"id":"quarkus-aesh io.quarkus.aesh.runtime.AeshMode","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-aesh io.quarkus.aesh.runtime.AeshRecorder","h":[["4.0.0.Beta1","+"],["4.0.0.Beta2",null]]}
 {"id":"quarkus-aesh io.quarkus.aesh.runtime.AeshRecorder$1","h":[["4.0.0.Beta1","+"],["4.0.0.Beta2",null]]}
@@ -5679,6 +5680,8 @@
 {"id":"quarkus-devtools-common io.quarkus.devtools.project.update.rewrite.operations.UpdatePropertyOperation$1","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-devtools-common io.quarkus.devtools.project.update.rewrite.operations.UpgradeGradlePluginOperation","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-devtools-common io.quarkus.devtools.project.update.rewrite.operations.UpgradeGradlePluginOperation$1","h":[["4.0.0.Beta1","+"]]}
+{"id":"quarkus-devtools-common io.quarkus.devtools.project.update.rewrite.operations.UpgradeMavenPluginOperation","h":[["4.0.2","+"]]}
+{"id":"quarkus-devtools-common io.quarkus.devtools.project.update.rewrite.operations.UpgradeMavenPluginOperation$1","h":[["4.0.2","+"]]}
 {"id":"quarkus-devtools-common io.quarkus.devtools.utils.Patterns","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-devtools-common io.quarkus.devtools.utils.Prompt","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-devtools-common io.quarkus.devtools.utils.SkillComposer","h":[["4.0.0.Beta1","+"]]}
@@ -6128,8 +6131,8 @@
 {"id":"quarkus-elytron-security io.quarkus.elytron.security.runtime.ElytronTrustedIdentityProvider$1","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-elytron-security-common io.quarkus.elytron.security.common.BcryptUtil","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-elytron-security-common io.quarkus.elytron.security.common.runtime.ElytronCommonRecorder","h":[["4.0.0.Beta1","+"]]}
-{"id":"quarkus-elytron-security-common io.quarkus.elytron.security.common.runtime.graal.DummyForJavadoc","h":[["4.0.0.Beta1","+"]]}
-{"id":"quarkus-elytron-security-common io.quarkus.elytron.security.common.runtime.graal.Target_org_wildfly_security_x500_util_X500PrincipalUtil","h":[["4.0.0.Beta1","+"]]}
+{"id":"quarkus-elytron-security-common io.quarkus.elytron.security.common.runtime.graal.DummyForJavadoc","h":[["4.0.0.Beta1","+"],["4.0.2",null]]}
+{"id":"quarkus-elytron-security-common io.quarkus.elytron.security.common.runtime.graal.Target_org_wildfly_security_x500_util_X500PrincipalUtil","h":[["4.0.0.Beta1","+"],["4.0.2",null]]}
 {"id":"quarkus-elytron-security-common-deployment io.quarkus.elytron.security.common.deployment.DummyForJavadoc","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-elytron-security-common-deployment io.quarkus.elytron.security.common.deployment.QuarkusSecurityCommonProcessor","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-elytron-security-deployment io.quarkus.elytron.security.deployment.ElytronDeploymentProcessor","h":[["4.0.0.Beta1","+"]]}
@@ -18938,6 +18941,8 @@
 {"id":"quarkus-hibernate-orm-deployment io.quarkus.hibernate.orm.deployment.model.JpaModelPersistenceUnitContributionBuildItem","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-hibernate-orm-deployment io.quarkus.hibernate.orm.deployment.model.JpaModelProcessor","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-hibernate-orm-deployment io.quarkus.hibernate.orm.deployment.model.JpaModelProcessor$$accessor","h":[["4.0.0.Beta1","+"]]}
+{"id":"quarkus-hibernate-orm-deployment io.quarkus.hibernate.orm.deployment.model.QueryMethodResultTypeScanner","h":[["4.0.2","+"]]}
+{"id":"quarkus-hibernate-orm-deployment io.quarkus.hibernate.orm.deployment.model.QueryMethodResultTypeScanner$1","h":[["4.0.2","+"]]}
 {"id":"quarkus-hibernate-orm-deployment io.quarkus.hibernate.orm.deployment.persistenceunit.PersistenceUnitProcessor","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-hibernate-orm-deployment io.quarkus.hibernate.orm.deployment.persistenceunit.PersistenceUnitProcessor$$accessor","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-hibernate-orm-deployment io.quarkus.hibernate.orm.deployment.persistencexml.PersistenceXmlProcessor","h":[["4.0.0.Beta1","+"]]}
@@ -19197,10 +19202,10 @@
 {"id":"quarkus-hibernate-search-backend-elasticsearch-common io.quarkus.hibernate.search.backend.elasticsearch.common.runtime.HibernateSearchConfigUtil","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-hibernate-search-backend-elasticsearch-common io.quarkus.hibernate.search.backend.elasticsearch.common.runtime.MapperContext","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-hibernate-search-backend-elasticsearch-common io.quarkus.hibernate.search.backend.elasticsearch.common.runtime.QuarkusAccessContext","h":[["4.0.0.Beta1","+"]]}
-{"id":"quarkus-hibernate-search-backend-elasticsearch-common io.quarkus.hibernate.search.backend.elasticsearch.common.runtime.graal.Substitute_ClientRest4ElasticsearchClient","h":[["4.0.0.Beta1","+"]]}
-{"id":"quarkus-hibernate-search-backend-elasticsearch-common io.quarkus.hibernate.search.backend.elasticsearch.common.runtime.graal.Substitute_ClientRest4ElasticsearchClientFactory","h":[["4.0.0.Beta1","+"]]}
-{"id":"quarkus-hibernate-search-backend-elasticsearch-common io.quarkus.hibernate.search.backend.elasticsearch.common.runtime.graal.Substitute_ElasticsearchClientBeanConfigurer","h":[["4.0.0.Beta1","+"]]}
-{"id":"quarkus-hibernate-search-backend-elasticsearch-common io.quarkus.hibernate.search.backend.elasticsearch.common.runtime.graal.Substitute_ElasticsearchClientBeanConfigurer$1","h":[["4.0.0.Beta1","+"]]}
+{"id":"quarkus-hibernate-search-backend-elasticsearch-common io.quarkus.hibernate.search.backend.elasticsearch.common.runtime.graal.Substitute_ClientRest4ElasticsearchClient","h":[["4.0.0.Beta1","+"],["4.0.2",null]]}
+{"id":"quarkus-hibernate-search-backend-elasticsearch-common io.quarkus.hibernate.search.backend.elasticsearch.common.runtime.graal.Substitute_ClientRest4ElasticsearchClientFactory","h":[["4.0.0.Beta1","+"],["4.0.2",null]]}
+{"id":"quarkus-hibernate-search-backend-elasticsearch-common io.quarkus.hibernate.search.backend.elasticsearch.common.runtime.graal.Substitute_ElasticsearchClientBeanConfigurer","h":[["4.0.0.Beta1","+"],["4.0.2",null]]}
+{"id":"quarkus-hibernate-search-backend-elasticsearch-common io.quarkus.hibernate.search.backend.elasticsearch.common.runtime.graal.Substitute_ElasticsearchClientBeanConfigurer$1","h":[["4.0.0.Beta1","+"],["4.0.2",null]]}
 {"id":"quarkus-hibernate-search-backend-elasticsearch-common-deployment io.quarkus.hibernate.search.backend.elasticsearch.common.deployment.HibernateSearchAccessorDiscovery","h":[["4.0.0.CR1","+"]]}
 {"id":"quarkus-hibernate-search-backend-elasticsearch-common-deployment io.quarkus.hibernate.search.backend.elasticsearch.common.deployment.HibernateSearchBackendElasticsearchEnabledBuildItem","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-hibernate-search-backend-elasticsearch-common-deployment io.quarkus.hibernate.search.backend.elasticsearch.common.deployment.HibernateSearchBackendElasticsearchProcessor","h":[["4.0.0.Beta1","+"]]}
@@ -19578,8 +19583,10 @@
 {"id":"quarkus-jackson io.quarkus.jackson.runtime.VertxHybridPoolJsonFactoryBuilderCustomizer","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-jackson io.quarkus.jackson.runtime.graal.JacksonDomSupport","h":[["4.0.0.Beta2","+"]]}
 {"id":"quarkus-jackson io.quarkus.jackson.runtime.graal.JacksonSerializerRegistrationFeature","h":[["4.0.0.Beta1","+"]]}
+{"id":"quarkus-jackson io.quarkus.jackson.runtime.graal.Target_FastDoubleSwar","h":[["4.0.2","+"]]}
 {"id":"quarkus-jackson io.quarkus.jackson.runtime.graal.Target_OptionalHandlerFactory","h":[["4.0.0.Beta2","+"]]}
 {"id":"quarkus-jackson io.quarkus.jackson.runtime.graal.Target_XMLGregorianCalendarSerializer","h":[["4.0.0.Beta2","+"]]}
+{"id":"quarkus-jackson io.quarkus.jackson.runtime.graal.Utf16Chunk","h":[["4.0.2","+"]]}
 {"id":"quarkus-jackson-deployment io.quarkus.jackson.deployment.IgnoreJsonDeserializeClassBuildItem","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-jackson-deployment io.quarkus.jackson.deployment.JacksonProcessor","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-jackson-deployment io.quarkus.jackson.deployment.JacksonProcessor$$accessor","h":[["4.0.0.Beta1","+"]]}
@@ -19690,7 +19697,7 @@
 {"id":"quarkus-jdbc-postgresql io.quarkus.jdbc.postgresql.runtime.graal.Remove_NTDSAPIWrapper","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-jdbc-postgresql io.quarkus.jdbc.postgresql.runtime.graal.SQLXMLFeature","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-jdbc-postgresql io.quarkus.jdbc.postgresql.runtime.graal.UncheckedSQLException","h":[["4.0.0.Beta1","+"]]}
-{"id":"quarkus-jdbc-postgresql io.quarkus.jdbc.postgresql.runtime.graal.UnsupportedTransformerFactoryFeatures","h":[["4.0.0.Beta1","+"]]}
+{"id":"quarkus-jdbc-postgresql io.quarkus.jdbc.postgresql.runtime.graal.UnsupportedTransformerFactoryFeatures","h":[["4.0.0.Beta1","+"],["4.0.2",null]]}
 {"id":"quarkus-jdbc-postgresql-deployment io.quarkus.jdbc.postgresql.deployment.JDBCPostgreSQLProcessor","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-jdbc-postgresql-deployment io.quarkus.jdbc.postgresql.deployment.PostgreSQLJDBCReflections","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-jfr io.quarkus.jfr.runtime.internal.JfrRecorder","h":[["4.0.0.Beta1","+"],["4.0.0.Beta2",null]]}
@@ -20981,7 +20988,10 @@
 {"id":"quarkus-micrometer io.quarkus.micrometer.runtime.registry.json.JsonMeterRegistry","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-micrometer io.quarkus.micrometer.runtime.registry.json.JsonTimer","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-micrometer io.quarkus.micrometer.runtime.registry.json.TimeWindowMin","h":[["4.0.0.Beta1","+"]]}
+{"id":"quarkus-micrometer-deployment io.quarkus.micrometer.deployment.LatencyUtilsStrippingClassVisitor","h":[["4.0.2","+"]]}
+{"id":"quarkus-micrometer-deployment io.quarkus.micrometer.deployment.LatencyUtilsStrippingClassVisitor$LatencyUtilsStrippingMethodVisitor","h":[["4.0.2","+"]]}
 {"id":"quarkus-micrometer-deployment io.quarkus.micrometer.deployment.MicrometerConfigAlwaysEnabledProcessor","h":[["4.0.0.Beta1","+"]]}
+{"id":"quarkus-micrometer-deployment io.quarkus.micrometer.deployment.MicrometerLatencyUtilsProcessor","h":[["4.0.2","+"]]}
 {"id":"quarkus-micrometer-deployment io.quarkus.micrometer.deployment.MicrometerProcessor","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-micrometer-deployment io.quarkus.micrometer.deployment.MicrometerProcessor$$accessor","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-micrometer-deployment io.quarkus.micrometer.deployment.MicrometerProcessor$1","h":[["4.0.0.Beta1","+"]]}
@@ -21352,6 +21362,7 @@
 {"id":"quarkus-netty io.quarkus.netty.runtime.graal.Target_io_netty_channel_ChannelHandlerMask","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-netty io.quarkus.netty.runtime.graal.Target_io_netty_handler_codec_compression_Brotli","h":[["4.0.0.Beta3","+"]]}
 {"id":"quarkus-netty io.quarkus.netty.runtime.graal.Target_io_netty_handler_codec_compression_ZlibCodecFactory","h":[["4.0.0.Beta1","+"]]}
+{"id":"quarkus-netty io.quarkus.netty.runtime.graal.Target_io_netty_handler_codec_compression_Zstd","h":[["4.0.2","+"]]}
 {"id":"quarkus-netty io.quarkus.netty.runtime.graal.Target_io_netty_handler_codec_compression_ZstdConstants","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-netty io.quarkus.netty.runtime.graal.Target_io_netty_handler_codec_compression_ZstdEncoder","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-netty io.quarkus.netty.runtime.graal.Target_io_netty_handler_codec_http2_DelegatingDecompressorFrameListener","h":[["4.0.0.Beta1","+"]]}
@@ -21374,7 +21385,8 @@
 {"id":"quarkus-netty io.quarkus.netty.runtime.graal.Target_io_netty_util_internal_CleanerJava24Linker","h":[["4.0.0.Beta3","+"]]}
 {"id":"quarkus-netty io.quarkus.netty.runtime.graal.Target_io_netty_util_internal_NativeLibraryLoader","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-netty io.quarkus.netty.runtime.graal.Target_io_netty_util_internal_logging_InternalLoggerFactory","h":[["4.0.0.Beta1","+"]]}
-{"id":"quarkus-netty io.quarkus.netty.runtime.graal.Target_io_netty_util_internal_shaded_org_jctools_util_UnsafeRefArrayAccess","h":[["4.0.0.Beta1","+"]]}
+{"id":"quarkus-netty io.quarkus.netty.runtime.graal.Target_io_netty_util_internal_shaded_org_jctools_util_UnsafeLongArrayAccess","h":[["4.0.2","+"]]}
+{"id":"quarkus-netty io.quarkus.netty.runtime.graal.Target_io_netty_util_internal_shaded_org_jctools_util_UnsafeRefArrayAccess","h":[["4.0.0.Beta1","+"],["4.0.2",null]]}
 {"id":"quarkus-netty io.quarkus.netty.runtime.graal.ZLibSubstitutions","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-netty io.quarkus.netty.runtime.virtual.VirtualAddress","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-netty io.quarkus.netty.runtime.virtual.VirtualChannel","h":[["4.0.0.Beta1","+"]]}
@@ -21901,8 +21913,8 @@
 {"id":"quarkus-oidc-client-registration io.quarkus.oidc.client.registration.runtime.DisabledOidcClientRegistrationException","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-oidc-client-registration io.quarkus.oidc.client.registration.runtime.OidcClientRegistrationException","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-oidc-client-registration io.quarkus.oidc.client.registration.runtime.OidcClientRegistrationImpl","h":[["4.0.0.Beta1","+"]]}
-{"id":"quarkus-oidc-client-registration io.quarkus.oidc.client.registration.runtime.OidcClientRegistrationImpl$1","h":[["4.0.0.Beta1","+"]]}
-{"id":"quarkus-oidc-client-registration io.quarkus.oidc.client.registration.runtime.OidcClientRegistrationImpl$1$1","h":[["4.0.0.Beta1","+"]]}
+{"id":"quarkus-oidc-client-registration io.quarkus.oidc.client.registration.runtime.OidcClientRegistrationImpl$1","h":[["4.0.0.Beta1","+"],["4.0.2",null]]}
+{"id":"quarkus-oidc-client-registration io.quarkus.oidc.client.registration.runtime.OidcClientRegistrationImpl$1$1","h":[["4.0.0.Beta1","+"],["4.0.2",null]]}
 {"id":"quarkus-oidc-client-registration io.quarkus.oidc.client.registration.runtime.OidcClientRegistrationImpl$ClientRegistrationHelper","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-oidc-client-registration io.quarkus.oidc.client.registration.runtime.OidcClientRegistrationRecorder","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-oidc-client-registration io.quarkus.oidc.client.registration.runtime.OidcClientRegistrationRecorder$1","h":[["4.0.0.Beta1","+"]]}
@@ -22172,12 +22184,15 @@
 {"id":"quarkus-opentelemetry io.quarkus.opentelemetry.runtime.exporter.otlp.metrics.NoopMetricExporter","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-opentelemetry io.quarkus.opentelemetry.runtime.exporter.otlp.metrics.VertxGrpcMetricExporter","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-opentelemetry io.quarkus.opentelemetry.runtime.exporter.otlp.metrics.VertxHttpMetricsExporter","h":[["4.0.0.Beta1","+"]]}
+{"id":"quarkus-opentelemetry io.quarkus.opentelemetry.runtime.exporter.otlp.sender.OtlpSignal","h":[["4.0.2","+"]]}
 {"id":"quarkus-opentelemetry io.quarkus.opentelemetry.runtime.exporter.otlp.sender.VertxGrpcSender","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-opentelemetry io.quarkus.opentelemetry.runtime.exporter.otlp.sender.VertxGrpcSender$1","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-opentelemetry io.quarkus.opentelemetry.runtime.exporter.otlp.sender.VertxGrpcSender$2","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-opentelemetry io.quarkus.opentelemetry.runtime.exporter.otlp.sender.VertxGrpcSender$3","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-opentelemetry io.quarkus.opentelemetry.runtime.exporter.otlp.sender.VertxGrpcSender$4","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-opentelemetry io.quarkus.opentelemetry.runtime.exporter.otlp.sender.VertxGrpcSender$5","h":[["4.0.0.Beta1","+"]]}
+{"id":"quarkus-opentelemetry io.quarkus.opentelemetry.runtime.exporter.otlp.sender.VertxGrpcSender$5$1","h":[["4.0.2","+"]]}
+{"id":"quarkus-opentelemetry io.quarkus.opentelemetry.runtime.exporter.otlp.sender.VertxGrpcSender$5$2","h":[["4.0.2","+"]]}
 {"id":"quarkus-opentelemetry io.quarkus.opentelemetry.runtime.exporter.otlp.sender.VertxGrpcSender$6","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-opentelemetry io.quarkus.opentelemetry.runtime.exporter.otlp.sender.VertxGrpcSender$ClientRequestOnSuccessHandler","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-opentelemetry io.quarkus.opentelemetry.runtime.exporter.otlp.sender.VertxGrpcSender$ClientRequestOnSuccessHandler$1","h":[["4.0.0.Beta1","+"]]}
@@ -23719,6 +23734,7 @@
 {"id":"quarkus-rest-client io.quarkus.rest.client.reactive.runtime.RestClientBuilderImpl","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-rest-client io.quarkus.rest.client.reactive.runtime.RestClientBuilderImpl$1","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-rest-client io.quarkus.rest.client.reactive.runtime.RestClientBuilderImpl$2","h":[["4.0.0.Beta1","+"]]}
+{"id":"quarkus-rest-client io.quarkus.rest.client.reactive.runtime.RestClientBuilderImpl$3","h":[["4.0.2","+"]]}
 {"id":"quarkus-rest-client io.quarkus.rest.client.reactive.runtime.RestClientCDIDelegateBuilder","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-rest-client io.quarkus.rest.client.reactive.runtime.RestClientCDIDelegateBuilder$1","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-rest-client io.quarkus.rest.client.reactive.runtime.RestClientListeners","h":[["4.0.0.Beta1","+"]]}
@@ -23849,6 +23865,8 @@
 {"id":"quarkus-rest-client-jaxrs io.quarkus.jaxrs.client.reactive.runtime.ToObjectArray$6","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-rest-client-jaxrs io.quarkus.jaxrs.client.reactive.runtime.ToObjectArray$7","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-rest-client-jaxrs io.quarkus.jaxrs.client.reactive.runtime.impl.MultipartResponseDataBase","h":[["4.0.0.Beta1","+"]]}
+{"id":"quarkus-rest-client-jaxrs-deployment io.quarkus.jaxrs.client.reactive.deployment.BeanParamFieldAccessorTransformer","h":[["4.0.2","+"]]}
+{"id":"quarkus-rest-client-jaxrs-deployment io.quarkus.jaxrs.client.reactive.deployment.BeanParamFieldAccessorTransformer$1","h":[["4.0.2","+"]]}
 {"id":"quarkus-rest-client-jaxrs-deployment io.quarkus.jaxrs.client.reactive.deployment.ClassRestClientContext","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-rest-client-jaxrs-deployment io.quarkus.jaxrs.client.reactive.deployment.JaxrsClientReactiveEnricher","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-rest-client-jaxrs-deployment io.quarkus.jaxrs.client.reactive.deployment.JaxrsClientReactiveEnricherBuildItem","h":[["4.0.0.Beta1","+"]]}

@@ -201,7 +201,7 @@
 {"id":"quarkus-oidc-token-propagation-reactive","h":[["2.7.1.Final","e4c34373b9e02979"],["3.7.2","c88dcbed3f3973e7"],["3.9.0.CR1","bc02ba8241dad744"],["3.16.0.CR1",null]]}
 {"id":"quarkus-openshift","h":[["1.3.0.CR1","cba9eb6a270bf8f6"],["2.0.1.Final","2de11a4c1bbe0495"],["2.3.0.CR1","7d6ee9e721ef925d"]]}
 {"id":"quarkus-openshift-client","h":[["1.10.0.Final","4a0e6474b11d3c13"],["1.10.1.Final","51f3b354dd5d2e3e"],["2.3.0.CR1","ffca656ddaf8f25b"]]}
-{"id":"quarkus-opentelemetry","h":[["1.13.0.Final","6974ba61b05c79e3"],["2.3.0.CR1","241d9dcf3977ec2d"],["3.4.2","9cdd4cc42487fb77"],["4.0.0.Beta1","335c36a176a2c165"]]}
+{"id":"quarkus-opentelemetry","h":[["1.13.0.Final","6974ba61b05c79e3"],["2.3.0.CR1","241d9dcf3977ec2d"],["3.4.2","9cdd4cc42487fb77"],["4.0.0.Beta1","335c36a176a2c165"],["4.0.2","5b09d8eb9006d972"]]}
 {"id":"quarkus-opentelemetry-exporter-jaeger","h":[["1.13.0.Final","3796bf1f5f055a11"],["2.3.0.CR1","f319d52b8da7b00d"],["2.14.0.CR1","4754d97db484a3f6"],["3.0.0.Alpha1","f319d52b8da7b00d"],["3.0.0.Alpha2","4754d97db484a3f6"],["3.13.0.CR1",null]]}
 {"id":"quarkus-opentelemetry-exporter-otlp","h":[["2.0.0.Final","26209986c624dcbc"],["2.3.0.CR1","bdb89cfbf46c40f5"],["2.14.0.CR1","8ddf526ea23379f6"],["3.0.0.Alpha1","bdb89cfbf46c40f5"],["3.0.0.Alpha2","8ddf526ea23379f6"],["3.13.0.CR1",null]]}
 {"id":"quarkus-opentelemetry-rest-client","h":[["2.0.0.CR3","5f254e63a208448b"],["2.1.0.CR1",null]]}

@@ -533,3 +533,4 @@
 {"version":"4.0.0.CR1","date":"2026-11-11","bom":true,"config":{"source":"model","extractor":"model-json/1","roots":275},"extensions":true,"classes":true,"platform":{"date":"2026-11-11"},"api":{"reader":"api/1"}}
 {"version":"4.0.0","date":"2026-11-18","bom":true,"config":{"source":"model","extractor":"model-json/1","roots":275},"extensions":true,"classes":true,"api":{"reader":"api/1"}}
 {"version":"4.0.1","date":"2026-11-25","bom":true,"config":{"source":"model","extractor":"model-json/1","roots":275},"extensions":true,"classes":true,"platform":{"date":"2026-11-25"},"api":{"reader":"api/1"}}
+{"version":"4.0.2","date":"2026-12-09","bom":true,"config":{"source":"model","extractor":"model-json/1","roots":275},"extensions":true,"classes":true,"platform":{"date":"2026-12-09"},"api":{"reader":"api/1"}}

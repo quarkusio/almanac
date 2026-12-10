@@ -2212,8 +2212,8 @@
 {"key":"quarkus.kafka.devservices.image-name","h":[["2.0.0.CR3","8461c24ba73a0678"],["2.5.4.Final","2398522b57dd2b79"],["2.6.0.CR1","8461c24ba73a0678"],["2.6.1.Final","2398522b57dd2b79"],["2.7.0.CR1","8edeb52f9fa591b6"],["2.8.0.CR1","9c11e9188e5ea350"],["2.13.0.CR1","ab8f7c62afbb46d2"],["2.16.0.CR1","2c6a391cf3f9eba2"],["3.0.0.Alpha1","ab8f7c62afbb46d2"],["3.0.0.Alpha3","2c6a391cf3f9eba2"]]}
 {"key":"quarkus.kafka.devservices.port","h":[["2.0.0.CR3","54f411124959e9f2"]]}
 {"key":"quarkus.kafka.devservices.provider","h":[["2.16.0.CR1","7186f0f303bd3cc3"],["3.0.0.Alpha1",null],["3.0.0.Alpha3","7186f0f303bd3cc3"],["3.26.0.CR1","7a1566cc681f9df3"],["3.35.0.CR1","dfe16ad1e25d5ec0"]]}
-{"key":"quarkus.kafka.devservices.redpanda.proxy-port","h":[["3.7.0.CR1","02c56df8d710b1bd"]]}
-{"key":"quarkus.kafka.devservices.redpanda.transaction-enabled","h":[["2.7.0.CR1","2e853ce8efc75370"],["2.12.0.CR1","e48e097be3e8b33d"],["3.7.0.CR1","a56c975f8bb4f73b"]]}
+{"key":"quarkus.kafka.devservices.redpanda.proxy-port","h":[["3.7.0.CR1","02c56df8d710b1bd"],["4.0.2","7ecc176779e6d150"]]}
+{"key":"quarkus.kafka.devservices.redpanda.transaction-enabled","h":[["2.7.0.CR1","2e853ce8efc75370"],["2.12.0.CR1","e48e097be3e8b33d"],["3.7.0.CR1","a56c975f8bb4f73b"],["4.0.2","ba0d8e184b4a350d"]]}
 {"key":"quarkus.kafka.devservices.service-name","h":[["2.1.0.CR1","bbbe87a3b8d0b5cc"]]}
 {"key":"quarkus.kafka.devservices.shared","h":[["2.1.0.CR1","5080814040bff46f"]]}
 {"key":"quarkus.kafka.devservices.strimzi.server-configs.*","h":[["3.31.0.CR1","3a46de01dfbf37ac"]]}
@@ -3555,7 +3555,7 @@
 {"key":"quarkus.log.handler.socket.*.json.zone-id","h":[["3.35.0.CR1","7a0ef725e96d16b0"]]}
 {"key":"quarkus.log.handler.socket.*.level","h":[["3.17.0.CR1","1a3ab1a0afeadc95"],["3.35.0.CR1","0a1ddd6ece016e61"]]}
 {"key":"quarkus.log.handler.socket.*.protocol","h":[["3.17.0.CR1","bd50c1b9f8fbfd1e"],["3.26.0.CR1","8b7f503a429b2c18"],["3.35.0.CR1","9a27412d3a79fd56"]]}
-{"key":"quarkus.log.handler.syslog.*.app-name","h":[["1.2.0.CR1","6af44b6c49508b6c"],["3.17.0.CR1","cf99f698dea00547"],["3.35.0.CR1","dcff3bf0a71fdd30"]]}
+{"key":"quarkus.log.handler.syslog.*.app-name","h":[["1.2.0.CR1","6af44b6c49508b6c"],["3.17.0.CR1","cf99f698dea00547"],["3.35.0.CR1","dcff3bf0a71fdd30"],["4.0.2","8742278841b5105b"]]}
 {"key":"quarkus.log.handler.syslog.*.async","h":[["1.2.0.CR1","aa3f660a61086e13"],["3.17.0.CR1","921f27f7e001dd39"],["3.24.0.CR1","15613e0e63fee879"],["3.35.0.CR1","b1e7742c3052af36"],["4.0.0.Beta1",null]]}
 {"key":"quarkus.log.handler.syslog.*.async.enable","h":[["3.24.0.CR1","1f46bdbf1ad3b4ee"],["3.26.0.CR1","beb844d6fb61b39a"],["3.35.0.CR1","5e3619cf85166638"],["4.0.0.Beta1",null]]}
 {"key":"quarkus.log.handler.syslog.*.async.enabled","h":[["3.26.0.CR1","9d6b27904cb83c97"],["3.35.0.CR1","0b6b8224a860aea9"]]}
@@ -3634,7 +3634,7 @@
 {"key":"quarkus.log.socket.json.zone-id","h":[["3.17.0.CR1","c49143203dd01be5"]]}
 {"key":"quarkus.log.socket.level","h":[["3.17.0.CR1","7e8576da13f8fa14"]]}
 {"key":"quarkus.log.socket.protocol","h":[["3.17.0.CR1","474b5a04dfb12b29"],["3.26.0.CR1","67173ec415537aef"]]}
-{"key":"quarkus.log.syslog.app-name","h":[["0.20.0","4e681d6aefce314f"],["3.17.0.CR1","43323c79c54b1ddd"]]}
+{"key":"quarkus.log.syslog.app-name","h":[["0.20.0","4e681d6aefce314f"],["3.17.0.CR1","43323c79c54b1ddd"],["4.0.2","c9e99e329e4fac30"]]}
 {"key":"quarkus.log.syslog.async","h":[["0.20.0","6ab1392719f6eddf"],["3.17.0.CR1","1543c6765deb1abe"],["3.24.0.CR1","2e89b645a93e9e38"],["4.0.0.Beta1",null]]}
 {"key":"quarkus.log.syslog.async.enable","h":[["3.24.0.CR1","b0a2b7d178712e60"],["3.26.0.CR1","dc53f68d0841118d"],["4.0.0.Beta1",null]]}
 {"key":"quarkus.log.syslog.async.enabled","h":[["3.26.0.CR1","391a2ff50cc35749"]]}
@@ -5465,6 +5465,7 @@
 {"key":"quarkus.package.jar.manifest.attributes.*","h":[["3.10.0.CR1","1911a62fdb8cdc49"],["3.11.0.CR1","e53cb154737f522d"]]}
 {"key":"quarkus.package.jar.manifest.sections.*","h":[["3.10.0.CR1","ed9c3a5cbc074342"],["3.11.0.CR1","15c8983f0422c9e0"]]}
 {"key":"quarkus.package.jar.tree-shake.excluded-artifacts","h":[["3.35.0.CR1","ae124313a6175df8"]]}
+{"key":"quarkus.package.jar.tree-shake.keep-classes","h":[["4.0.2","35b77c9d92c6dd9f"]]}
 {"key":"quarkus.package.jar.tree-shake.mode","h":[["3.35.0.CR1","dccf4089ecdfcc2a"]]}
 {"key":"quarkus.package.jar.type","h":[["3.10.0.CR1","365f7480bd6af8c3"],["3.26.0.CR1","f70af67875a61787"],["3.32.0.CR1","488c08117978b8bc"]]}
 {"key":"quarkus.package.jar.user-configured-ignored-entries","h":[["3.10.0.CR1","3bcef9bf3cd9229c"]]}
