@@ -2844,7 +2844,7 @@
 {"id":"org.eclipse.microprofile.config:microprofile-config-api","h":[["0.11.0","1.3"],["1.3.0.Alpha2","1.4"],["2.0.0.Alpha1","2.0"],["2.7.3.Final","2.0.1"],["3.0.0.Alpha1","3.0"],["3.0.0.Alpha4","3.0.2"],["3.0.1.Final","3.0.3"],["3.8.6","3.1"],["3.9.0.CR1","3.0.3"],["3.11.0.CR1","3.1"],["3.33.3","3.1.1"],["3.34.0.CR1","3.1"],["3.36.1","3.1.1-RC1"],["3.37.1","3.1.1"],["4.0.0.CR1","3.1.3"]]}
 {"id":"org.eclipse.microprofile.context-propagation:microprofile-context-propagation-api","h":[["0.15.0","1.0-RC1"],["0.23.0","1.0"],["0.24.0","1.0.1"],["2.0.0.Alpha2","1.2"],["3.0.0.Alpha1","1.3"]]}
 {"id":"org.eclipse.microprofile.fault-tolerance:microprofile-fault-tolerance-api","h":[["3.0.0.CR1","4.0.2"],["3.16.0.CR1","4.1.1"],["3.22.0.CR1","4.1.2"]]}
-{"id":"org.eclipse.microprofile.health:microprofile-health-api","h":[["3.0.0.CR1","4.0"],["3.0.0.CR2","4.0.1"],["4.0.0.Beta2","4.0.2"],["4.0.2","="]]}
+{"id":"org.eclipse.microprofile.health:microprofile-health-api","h":[["3.0.0.CR1","4.0"],["3.0.0.CR2","4.0.1"],["4.0.0.Beta2","4.0.2"],["4.0.2","="],["4.0.2.1","4.0.2"]]}
 {"id":"org.eclipse.microprofile.jwt:microprofile-jwt-auth-api","h":[["1.13.0.CR1","1.1.1"],["2.0.0.Alpha1","1.2"],["3.0.0.Alpha1","2.0"],["3.0.0.Alpha4","2.1"],["4.0.0","2.2.1"]]}
 {"id":"org.eclipse.microprofile.lra:microprofile-lra-api","h":[["2.12.0.CR1","1.0"],["3.0.0.Alpha1","2.0-RC1"],["3.0.0.Alpha6","2.0"],["3.15.6","2.0.1"],["3.16.0.CR1","2.0"],["3.19.4","2.0.1"],["3.20.0.CR1","2.0"],["3.20.0","2.0.1"],["3.32.0","2.0.2"]]}
 {"id":"org.eclipse.microprofile.metrics:microprofile-metrics-api","h":[["1.3.0.Alpha2","2.3"],["2.0.0.Alpha1","3.0"],["2.7.2.Final","3.0.1"],["3.0.0.Alpha1","4.0.1"],["3.31.0.CR1",null]]}

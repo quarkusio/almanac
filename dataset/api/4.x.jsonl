@@ -30418,6 +30418,7 @@
 {"id":"quarkus-keycloak-authorization io.quarkus.keycloak.pep.runtime.KeycloakPolicyEnforcerUtil","h":[["4.0.0.Beta1","+f"]]}
 {"id":"quarkus-keycloak-authorization io.quarkus.keycloak.pep.runtime.VertxHttpFacade","h":[["4.0.0.Beta1","+ implements org.keycloak.adapters.authorization.spi.HttpRequest,org.keycloak.adapters.authorization.spi.HttpResponse"]]}
 {"id":"quarkus-keycloak-authorization io.quarkus.keycloak.pep.runtime.VertxHttpFacade <init>(Lio/vertx/ext/web/RoutingContext;Ljava/lang/String;J)V","h":[["4.0.0.Beta1","+"]]}
+{"id":"quarkus-keycloak-authorization io.quarkus.keycloak.pep.runtime.VertxHttpFacade <init>(Lio/vertx/ext/web/RoutingContext;Ljava/lang/String;JLjava/lang/String;)V","h":[["4.0.2.1","+"]]}
 {"id":"quarkus-keycloak-authorization io.quarkus.keycloak.pep.runtime.VertxHttpFacade getCookieValue(Ljava/lang/String;)Ljava/lang/String;","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-keycloak-authorization io.quarkus.keycloak.pep.runtime.VertxHttpFacade getFirstParam(Ljava/lang/String;)Ljava/lang/String;","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-keycloak-authorization io.quarkus.keycloak.pep.runtime.VertxHttpFacade getHeader(Ljava/lang/String;)Ljava/lang/String;","h":[["4.0.0.Beta1","+"]]}
@@ -67580,6 +67581,10 @@
 {"id":"quarkus-vertx-http io.quarkus.vertx.http.runtime.security.HttpSecurityUtils","h":[["4.0.0.Beta1","+f"]]}
 {"id":"quarkus-vertx-http io.quarkus.vertx.http.runtime.security.HttpSecurityUtils ROUTING_CONTEXT_ATTRIBUTE:Ljava/lang/String;","h":[["4.0.0.Beta1","+sf"]]}
 {"id":"quarkus-vertx-http io.quarkus.vertx.http.runtime.security.HttpSecurityUtils addAuthenticationFailureToEvent(Lio/quarkus/security/AuthenticationFailedException;Lio/vertx/ext/web/RoutingContext;)V","h":[["4.0.0.Beta1","+s"]]}
+{"id":"quarkus-vertx-http io.quarkus.vertx.http.runtime.security.HttpSecurityUtils containsEncodedSemicolon(Ljava/lang/String;)Z","h":[["4.0.2.1","+s"]]}
+{"id":"quarkus-vertx-http io.quarkus.vertx.http.runtime.security.HttpSecurityUtils containsEncodedSlash(Ljava/lang/String;)Z","h":[["4.0.2.1","+s"]]}
+{"id":"quarkus-vertx-http io.quarkus.vertx.http.runtime.security.HttpSecurityUtils decodedRouterPath(Ljava/lang/String;)Ljava/lang/String;","h":[["4.0.2.1","+s"]]}
+{"id":"quarkus-vertx-http io.quarkus.vertx.http.runtime.security.HttpSecurityUtils decodedSlashPath(Ljava/lang/String;)Ljava/lang/String;","h":[["4.0.2.1","+s"]]}
 {"id":"quarkus-vertx-http io.quarkus.vertx.http.runtime.security.HttpSecurityUtils getAuthenticationFailureFromEvent(Lio/vertx/ext/web/RoutingContext;)Lio/quarkus/security/AuthenticationFailedException;","h":[["4.0.0.Beta1","+s"]]}
 {"id":"quarkus-vertx-http io.quarkus.vertx.http.runtime.security.HttpSecurityUtils getCommonName(Ljavax/security/auth/x500/X500Principal;)Ljava/lang/String;","h":[["4.0.0.Beta1","+s"]]}
 {"id":"quarkus-vertx-http io.quarkus.vertx.http.runtime.security.HttpSecurityUtils getDefaultAuthConfig()Lio/quarkus/vertx/http/runtime/AuthRuntimeConfig;","h":[["4.0.0.CR1","+s"]]}
@@ -67590,6 +67595,7 @@
 {"id":"quarkus-vertx-http io.quarkus.vertx.http.runtime.security.HttpSecurityUtils getRoutingContextAttribute(Ljava/util/Map;)Lio/vertx/ext/web/RoutingContext;","h":[["4.0.0.Beta1","+s"]]}
 {"id":"quarkus-vertx-http io.quarkus.vertx.http.runtime.security.HttpSecurityUtils getSecurityIdentities(Lio/quarkus/security/identity/SecurityIdentity;)Ljava/util/Map;","h":[["4.0.0.Beta1","+s"]]}
 {"id":"quarkus-vertx-http io.quarkus.vertx.http.runtime.security.HttpSecurityUtils getSecurityIdentities(Lio/vertx/ext/web/RoutingContext;)Ljava/util/Map;","h":[["4.0.0.Beta1","+s"]]}
+{"id":"quarkus-vertx-http io.quarkus.vertx.http.runtime.security.HttpSecurityUtils isAmbiguousPath(Ljava/lang/String;)Z","h":[["4.0.2.1","+s"]]}
 {"id":"quarkus-vertx-http io.quarkus.vertx.http.runtime.security.HttpSecurityUtils normalizePath(Ljava/lang/String;)Ljava/lang/String;","h":[["4.0.0.Beta1","+s"]]}
 {"id":"quarkus-vertx-http io.quarkus.vertx.http.runtime.security.HttpSecurityUtils pathWithoutMatrixParams(Ljava/lang/String;)Ljava/lang/String;","h":[["4.0.0.Beta1","+s"]]}
 {"id":"quarkus-vertx-http io.quarkus.vertx.http.runtime.security.HttpSecurityUtils setRoutingContextAttribute(Lio/quarkus/security/identity/request/AuthenticationRequest;Lio/vertx/ext/web/RoutingContext;)Lio/quarkus/security/identity/request/AuthenticationRequest;","h":[["4.0.0.Beta1","+s"]]}

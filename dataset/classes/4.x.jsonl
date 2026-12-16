@@ -21783,6 +21783,7 @@
 {"id":"quarkus-oidc io.quarkus.oidc.runtime.StaticTenantResolver$HeaderBasedTenantResolver","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-oidc io.quarkus.oidc.runtime.StaticTenantResolver$IssuerBasedTenantResolver","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-oidc io.quarkus.oidc.runtime.StaticTenantResolver$IssuerBasedTenantResolver$1","h":[["4.0.0.Beta1","+"]]}
+{"id":"quarkus-oidc io.quarkus.oidc.runtime.StaticTenantResolver$PathBasedTenantResolver","h":[["4.0.2.1","+"]]}
 {"id":"quarkus-oidc io.quarkus.oidc.runtime.StaticTenantResolver$PathMatchingTenantResolver","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-oidc io.quarkus.oidc.runtime.StepUpAuthenticationPolicy","h":[["4.0.0.Beta1","+"]]}
 {"id":"quarkus-oidc io.quarkus.oidc.runtime.TenantConfigBean","h":[["4.0.0.Beta1","+"]]}
